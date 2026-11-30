@@ -22,7 +22,7 @@ import matplotlib.colors as mcolors
 
 norm = mcolors.Normalize(vmin=0, vmax=1)
 
-KORUSDECODE_VERSION = "v1.1.1"
+KORUSDECODE_VERSION = "v1.2.0"
 
 # Define cluster colors
 UNSUPERVISED_PALETTE = [
