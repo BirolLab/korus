@@ -5,7 +5,7 @@ import argparse
 from pathlib import Path
 import sys
 
-KORUS_AGGREGATEMATRICES_VERSION = "v1.1.1"
+KORUS_AGGREGATEMATRICES_VERSION = "v1.2.0"
 
 def parse_arguments():
     """Parse matrix paths and output options."""

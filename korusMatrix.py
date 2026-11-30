@@ -10,7 +10,7 @@ import gzip
 import io
 import math
 
-KORUSMATRIX_VERSION = "v1.1.1"
+KORUSMATRIX_VERSION = "v1.2.0"
 
 # ----------------------
 # OPEN KMER FILE
