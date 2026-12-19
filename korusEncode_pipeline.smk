@@ -135,7 +135,7 @@ rule ntedit_genome_bf:
         ntcard_f_stats = f"{prefix}-genome.k{k}.tsv",
         genomes = genomes
     output:
-        f"{prefix}-genome_k{k}.bf"
+        temp(f"{prefix}-genome_k{k}.bf")
     params:
         options = f"-k {k} -t {n_threads}",
         benchmark = f"{time_command} make_bf_{prefix}-genome_k{k}.time"
